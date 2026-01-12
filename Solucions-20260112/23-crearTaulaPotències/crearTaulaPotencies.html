@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">	
+  <title>Exemple</title>
+  <link type="text/css" rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section>
+    <h1>Exemple JavaScript</h1>
+    <button id="crear">Crear taula</button>
+    <button id="buidar">Buidar taula</button>
+    <article>
+      <table id="taula" >
+        <tr>
+          <th>n</th>
+          <th>2<sup>n</sup></th>
+        </tr>
+      </table>
+    </article>
+  </section>
+  <script>
+	const taula = document.getElementById("taula");
+	
+    function crearFila(valor1, valor2) {
+		// TODO: es crea una nova fila amb dues caselles
+		// amb els dos valors donats. Usar: insertRow i insertCell
+      let fila = taula.insertRow(-1);
+      let c1 = fila.insertCell(0);
+      let c2 = fila.insertCell(1);
+      c1.innerHTML = valor1;
+      c2.innerHTML = valor2;
+      
+    }
+    function buidarTaula(){
+		// TODO: es posa display a none i s'eliminen totes les files. Atenció tbody       
+      taula.style.display = "none";
+      let mida = taula.rows.length;
+      for (let i = 0; i<mida-1; ++i) taula.deleteRow(-1);
+  }
+	
+	function crearTaula(){
+		//TODO: buidar la taula. Demanar quantes files. Crear-les.
+    //  Posar display a 'table'
+    buidarTaula();
+    let quantes = prompt("Quantes?",10);
+    for (let i=0; i<quantes; ++i) crearFila(i, Math.pow(2,i));
+    taula.style.display = "table";
+  }
+	
+  document.getElementById("crear").addEventListener('click',crearTaula);
+  document.getElementById("buidar").addEventListener('click',buidarTaula);
+	//TODO: programar els controladors dels esdeveniments
+ 
+  </script>
+</body>

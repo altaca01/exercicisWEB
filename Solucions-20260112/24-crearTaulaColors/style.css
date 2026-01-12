@@ -1,0 +1,12 @@
+article {
+	padding: 50px 0 0 100px;
+	}
+table {
+	border-collapse: collapse; 
+	border: 1px solid
+	}
+td {
+	border: 1px solid #ddd;
+	width: 50px; 
+	height: 20px
+	}

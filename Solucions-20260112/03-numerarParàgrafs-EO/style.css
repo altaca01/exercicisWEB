@@ -1,0 +1,26 @@
+
+section {
+	width: 70%;
+	margin: 0 auto;
+	}
+p {
+	padding-left: 100px;
+	position: relative; 
+	text-align: justify
+	}
+.numD {
+	position: absolute;
+	left: 100%;width: 65px;
+	font-size: 3em;
+	display: block;
+	text-align: right;
+	}
+.numE {
+	position: absolute;
+	padding-left: 20px;
+	width: 65px;
+	left: 0;
+	font-size: 3em;
+	display: block;
+	text-align: right;}
+  

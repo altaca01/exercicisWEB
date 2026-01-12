@@ -1,0 +1,27 @@
+
+article {
+	padding: 50px 0 0 100px;
+	}
+table {
+	border-collapse: collapse;
+	}
+td {
+	width: 2em; 
+	border: 1px solid #ddd;
+	padding: 8px;
+	text-align: right
+	}
+.fila1, .columna1 {
+	width: 2em; 
+	border: 1px solid #ddd;
+	padding: 8px;
+	text-align: right; 
+	background-color: #00ff22;
+	}
+tr:nth-child(even){
+	background-color: #f2f2f2;
+	}
+tr:hover {
+	background-color: #ddd;
+	}
+

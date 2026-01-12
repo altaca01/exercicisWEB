@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">	
+  <title>Exemple</title>
+  <link type="text/css" rel="stylesheet" href="style.css">
+  </head>
+<body>
+  <section>
+    <h1>Exemple JavaScript</h1>
+    Nou paràgraf a afegir: <input type="text" id="nouP"/><br/>
+    <button id="afegir"> Afegir </button>
+    <article>
+    </article>
+  </section>
+  
+  <script>
+    let contingutNouP = document.getElementById('nouP')
+    function afegirParagraf(){
+      let nouText = contingutNouP.value;
+      contingutNouP.value = '';//agafar el contingut de nouP i netejar-lo
+      if (nouText.trim().length > 0){
+        //crear un nou paràgraf
+        let par = document.createElement("p");
+        //crear un node text i afegir-lo al paràgraf
+        let text = document.createTextNode(nouText);
+        par.appendChild(text);
+        //afegir el paràgraf dins article
+        document.querySelector("article").appendChild(par);
+      }
+    }
+    
+    document.getElementById('afegir').onclick = afegirParagraf
+    
+  </script>
+</body>
+</html>

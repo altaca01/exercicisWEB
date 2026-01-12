@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8"></meta>
+    <title>Calculadora</title>
+    <link rel="stylesheet" type="text/css" href="calcula.css" />
+	<script type="text/javascript" src="calcula.js"></script>
+</head>
+<body>
+<div id="contingut">
+    <h1>Calculadora</h1>
+    <p>Entra els valors i prem "Calcula".</p>
+    <div id="valorsCalc">
+        <label for="subtotal">Subtotal:</label>
+        <input type="text" id="subtotal" /><br />
+
+        <label for="percen">Iva:</label>
+        <input type="text" id="percen" />%<br />
+
+        <label for="totalpercen">Total Iva:</label>
+        <input type="text" id="totalpercen" disabled="disabled" /><br />
+
+        <label for="total">Total:</label>
+        <input type="text" id="total" disabled="disabled" /><br />
+
+        <label>&nbsp;</label>
+        <input type="button" id="calcula" value="Calcula" /><br />
+    </div>
+	<p id="Data">-</p>
+</div>
+</body>
+</html>

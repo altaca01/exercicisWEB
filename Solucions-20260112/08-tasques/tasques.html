@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Gestió de tasques</title>
+	<meta charset="UTF-8"></meta>
+	<link rel="stylesheet" type="text/css" href="tasques.css"></link>
+	<script type="text/javascript" src="tasques.js"></script>
+</head>
+
+<body>
+	<div id="contingut">
+		<header>
+			<h1>Gestor de Tasques</h1>
+		</header>
+		<nav>
+			<p><input type="button" name="afegirTasca" id="afegirTasca"
+				value="Afegir Tasca" /></p>
+			<p><input type="button" name="modificarTasca" id="modificarTasca"
+				value="Modificar Tasca" /></p>
+			<p><input type="button" name="esborrarTasca" id="esborrarTasca"
+				value="Eliminar Tasca" /></p>
+			<p><input type="button" name="pujarTasca" id="pujarTasca"
+				value="Prioritzar Tasca" /></p>
+		</nav>
+		
+		<section id="tasques">
+			<textarea id="llistaTasques" rows="5" cols="50"></textarea>
+			<p> <input type="checkbox" name="mostraTipus" id="mostraTipus" value="tipus" /> Marca si vols mostrar el tipus </p>
+
+			<p> Selecciona les tasques a mostrar:
+				<select name="tipusTasques" id="tipusTasques">
+					<optgroup label="tipusTasques">
+						<option value="totes">Totes </option>
+						<option value="OB">Obligatòries </option>
+						<option value="OP">Opcionals </option>
+					</optgroup>
+				</select>
+			</p>
+	
+		</section>
+	</div>	
+</body>
+</html>

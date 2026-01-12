@@ -1,0 +1,28 @@
+section {
+	width: 70%;
+	}
+p {
+	padding-left: 100px;
+	position: relative;
+	}
+.data {
+	position: absolute;
+	left: 100%;
+	font-size: 1.2em;
+	display: block;
+	text-align: right;
+	}
+.num {
+	position: absolute;
+	padding-left: 20px;
+	width: 65px;
+	left: 0;
+	font-size: 2em;
+	display: block;
+	text-align: right;
+	}
+button{
+	padding: 10px;
+	font-size: 1.2em;
+	border-radius: 10px;
+	}

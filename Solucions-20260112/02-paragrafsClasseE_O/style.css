@@ -1,0 +1,16 @@
+section {
+	width: 70%;
+	margin: 0 auto;
+	}
+p {
+	margin: 5px;
+	padding: 10px 50px;
+	text-align: justify; 
+	border-radius: 10px
+	}
+.parell{
+	background-color: aqua
+	}
+.imparell{
+	background-color: bisque
+	}

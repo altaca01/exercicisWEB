@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">	
+  <title>Exemple</title>
+  <link type="text/css" rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section>
+    <h1>Exemple JavaScript</h1>
+    <article>
+      <table id="taula">
+        
+      </table>
+    </article>
+  </section>
+  <script>
+    var r = new Array("00","33","66","99","CC","FF"); 
+    var g = new Array("00","33","66","99","CC","FF"); 
+    var b = new Array("00","33","66","99","CC","FF");
+	
+    function crearFilaColors(vermellVerd) {
+      var taula = document.getElementById("taula");
+      var fila = taula.insertRow(-1);
+      b.forEach(blau => {
+        color = vermellVerd + blau;
+        let casella = fila.insertCell(-1);
+        casella.style.backgroundColor = color;
+      })
+    }
+    function crearTaulaColors(){
+      r.forEach(vermell => {
+        g.forEach(verd => {
+          crearFilaColors('#' + vermell + verd);
+        }); 
+      });
+    }
+    
+    window.onload = function () {
+      crearTaulaColors();
+    }   
+
+  </script>
+</body>
